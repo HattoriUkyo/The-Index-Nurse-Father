@@ -1,0 +1,10 @@
+config.json
+node_modules/
+cooldowns.json
+data/
+.wrangler/
+*.exe
+.env
+stuff.txt
+auto.json
+cloudflare/

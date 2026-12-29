@@ -1,0 +1,13 @@
+{
+  "name": "gentle-wind-cf3f",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "shiryudev",
+      "database_id": "96a1ac9c-6422-4fc1-a5d6-04a097c56efb"
+    }
+  ]
+}
